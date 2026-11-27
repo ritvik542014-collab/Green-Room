@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenroom – local music, heard first</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<header><div class="col">
+  <a class="logo" href="index.html">Greenroom</a>
+  <nav aria-label="Main"><a href="index.html">Discover</a><a href="join.html">Join</a></nav>
+</div></header>
+<main class="col" id="app">
+  <h1>Local music, heard first.</h1>
+  <p class="lead">Listen to musicians near you. Contact the ones who are open to bookings.</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search name, instrument or city" aria-label="Search">
+    <select id="g" aria-label="Genre"><option value="">All genres</option></select>
+    <select id="s" aria-label="Sort"><option value="new">Just joined</option><option value="plays">Most played</option></select>
+    <label class="chk"><input id="gm" type="checkbox"> Gigs in the next 30 days</label>
+  </div>
+  <div id="list"></div>
+</main>
+<div id="toast" role="status"></div>
+
+<script src="js/helpers.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/discover.js"></script>
+</body>
+</html>

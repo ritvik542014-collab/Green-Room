@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join – Greenroom</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<header><div class="col">
+  <a class="logo" href="index.html">Greenroom</a>
+  <nav aria-label="Main"><a href="index.html">Discover</a><a href="join.html">Join</a></nav>
+</div></header>
+<main class="col" id="app">
+  <h1>Create your profile</h1>
+  <p class="lead">Free, and it takes a minute. Your profile goes live as soon as you save it.</p>
+  <form id="join" novalidate>
+    <label>Name or band name<input id="n" required></label>
+    <label>Instrument or role<input id="r" required placeholder="Vocals, bass, tabla…"></label>
+    <label>Genre<select id="ge"><option>Rock</option><option>Folk</option><option>Jazz</option><option>Pop</option><option>Hip-hop</option><option>Classical</option><option>Other</option></select></label>
+    <label>City<input id="c" required></label>
+    <label>Short bio<textarea id="b" rows="3"></textarea></label>
+    <fieldset class="checks" style="border:0;padding:0"><legend style="font-weight:500;margin-bottom:6px">Open to</legend>
+      <label><input type="checkbox" name="open" value="Bookings"> Bookings</label>
+      <label><input type="checkbox" name="open" value="Collaborations"> Collaborations</label>
+      <label><input type="checkbox" name="open" value="Just sharing" checked> Just sharing</label>
+    </fieldset>
+    <label>Sample songs (up to 3 audio files, 10 MB each)<input id="f" type="file" accept="audio/*" multiple></label>
+    <fieldset style="border:0;padding:0;display:grid;gap:8px"><legend style="font-weight:500;margin-bottom:6px">Upcoming gigs (optional)</legend>
+      <div class="gigin"><input id="g1d" type="date" aria-label="Gig 1 date"><input id="g1v" placeholder="Venue and city" aria-label="Gig 1 venue"></div>
+      <div class="gigin"><input id="g2d" type="date" aria-label="Gig 2 date"><input id="g2v" placeholder="Venue and city" aria-label="Gig 2 venue"></div>
+    </fieldset>
+    <label>Spotify link<input id="sp" type="url" placeholder="https://open.spotify.com/…"></label>
+    <label>YouTube Music link<input id="yt" type="url" placeholder="https://music.youtube.com/watch?v=…"></label>
+    <label>Other link (Instagram, SoundCloud…)<input id="ot" type="url"></label>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn">Create profile</button>
+  </form>
+</main>
+<div id="toast" role="status"></div>
+
+<script src="js/helpers.js"></script>
+<script src="js/db.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/join.js"></script>
+</body>
+</html>
